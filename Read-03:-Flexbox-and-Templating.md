@@ -1,0 +1,21 @@
+Handlebars is a templating engine which is powerful, simple to use and has a large community. It allows the simplification of repetition in your HTML and a better connection from your JS to the DOM. 
+- Adding Handlebars to project (JS)
+  - <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/2.0.0/handlebars.js"></script>
+- Templates (HTML)
+  - Goes in the <head>, below CSS, in a script tag
+  - <script id="whatever" type="text/x-handlebars-template">
+    - template
+- Expressions
+  - Substitutions in the template that refer back to the JS must be captured within double curly braces {{}}. If it doesn't refer back to JS code and instead is HTML, but includes HTML tags within it, use triple curly braces {{{}}}. 
+- Context
+  - Object where properties are looked up via what's in the curly braces
+  - Every template has a context
+  - On the top level, this is the JS object passed into the template
+  - Helpers like #each and #with modify it
+- Helpers
+  - Since JS can't be written directly into template (it's HTML after all), helpers like #each, #if, else simulate JS conditions to iterate over the object in a desired way. If not done through templating, must be done through JS
+- Block helpers
+  - Very powerful - can manipulate the HTML directly in the template
+  - Have opening and closing tags
+  - Ex. {{#uppercase}} hi {{/uppercase}}
+  - Pretty neat tbh
