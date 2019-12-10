@@ -1,0 +1,22 @@
+- Roy Fielding - wrote the first web servers that sent docs across the internet and researched how the web works
+- He wrote HTTP - protocol that connects servers of information to your local machine - describes location of something (not just web pages) anywhere in the world from anywhere - the foundation of the web (like GPS coordinates for knowledge and information)
+- REST: architectural style the WWW is built on
+  - Provides the definition of a "resource", which is what the coordinates(?) refer to when pointing to something
+- A web page is a "representation" of a resource
+- URL tells browser there's a concept somewhere
+- Then browser asks for specific representation of that concept (in the case of web pages, the structure of a web page)
+- Other representations include Web Services AKA APIs
+  - Machines could use the web just like people do
+  - Computers can use these same protocols to send messages to each other, but not efficient as it is
+    - Today, more computers are needed to talk to a lot more other computers in order to get and send information
+    - Need a way of having a machine tell another machine about a resource located on a separate machine that isn't located on the current machine (redirects)
+    - Refers to the URL to give this information - it's the way machines know where things are located
+- Polymorphism: different nouns can have the same verb applied to them
+  - Ex. instead of "getting the laptop, bottle,  book", you can "use the laptop, drop the bottle, burn the book", etc
+  - Some verbs are universal (GET, PUT, DELETE)
+- HTTP is about applying verbs to nouns - browser does an HTTP GET on the URL you type and a web page is returned
+- Images on web pages are separate resources, whose URLs are specified within the page
+  - Browser will GET all of these things (same verb can be applied to different nouns) - and browsers typically only GET, not much more
+- But HTTP is capable of much more, since it's a general purpose protocol for applying verbs to nouns
+- If computers knew how to handle nouns better, more interesting things could get done
+- GET, POST, PUT, PATCH are other verbs
