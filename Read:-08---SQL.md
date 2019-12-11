@@ -51,4 +51,27 @@ https://sqlbolt.com/
   - IN (...) : string exists in list
   - NOT IN (...) : string doesn't exist 
 
-## Lesson 4: 
+## Lesson 4: Filtering and sorting query results 
+- DISTINCT expression: discard rows that have a duplicate column value (discard duplicate rows)
+  - SELECT DISTINCT column, another_column, ...
+  - FROM mytable
+  - WHERE condition(s);
+- Ordering results
+  - Most data unordered in reality - becomes increasingly difficult to sort larger datasets 
+  - ORDER BY expression: sorts results by given column in ascending/descending order
+    - ORDER BY column ASC/DESC;
+- Limiting results to a subset
+  - LIMIT or OFFSET: clauses added to ORDER BY to indicate results you care about
+    - LIMIT: reduces number of rows to return
+
+## Lesson 13: 
+
+## Lesson 14: 
+
+## Lesson 15: 
+
+## Lesson 16: 
+
+## Lesson 17: 
+
+## Lesson 18: 
