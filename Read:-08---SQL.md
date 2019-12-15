@@ -63,15 +63,64 @@ https://sqlbolt.com/
 - Limiting results to a subset
   - LIMIT or OFFSET: clauses added to ORDER BY to indicate results you care about
     - LIMIT: reduces number of rows to return
+    - OFFSET: will list whatever is desired + value adjusted from start of results
 
-## Lesson 13: 
+So far, we know SELECT, FROM, WHERE, ORDER BY ASC/DESC, LIMIT OFFSET
 
-## Lesson 14: 
+## Lesson 13: Inserting rows
+- Database schema: describes structure of each table, and the datatypes that each column can contain; allows databases to be efficient by being consistent
+  - Ex. in movies table, values in Year must be integer and values in Title must be string
+- Inserting new data
+  - INSERT statement
+    - Declares which table to write to, columns of data to be filled, and 1+ rows to insert
+    - INSERT INTO mytable (column, another column) VALUES (value/expr, value/expr)
+      - Values must match number of columns 
 
-## Lesson 15: 
+## Lesson 14: Updating rows
+- Similar to INSERT INTO, you can UPDATE mytable
+- SET column = value/expr, othercolumn = value/expr
+- WHERE condition;
 
-## Lesson 16: 
+## Lesson 15: Deleting rows
+- DELETE statement - describes table to act on
+- WHERE: dictates which rows to delete
+  - If WHERE not included, all rows will be deleted
+- Like UPDATE, run constraint in a SELECT query first to ensure right rows are being removed
 
-## Lesson 17: 
+## Lesson 16: Creating tables
+- CREATE TABLE IF NOT EXISTS
+- Use when new entities and relationships to store in database
+- Structure of new table defined by table schema, which defines series of columns
+  - Each column has name, type of data allowed in that column, optional table constraint on values being inserted, and optional default value
+  - If a table already exists with the name given, error will be thrown, so IF NOT EXISTS should be included
+  - Data types
+    - INTEGER, BOOLEAN
+    - FLOAT, DOUBLE, REAL
+    - CHARACTER(max characters can store), VARCHAR(max), TEXT
+    - DATE, DATETIME
+    - BLOB - SQL can store data in blobs in database (metadata stuff idk)
+- Table constraints: each column can have constraints on it which limit what values can be inserted
+  - PRIMARY KEY: values in this column are unique, and each value can be used to id a single row
+  - AUTOINCREMENT: value automatically filled in and incremented with each row insertion (not supported for all database types)
+  - UNIQUE: values in this column have to be unique (not the same as PRIMARY KEY, which id's the whole row itself)
+  - NOT NULL: inserted value cannot be null
+  - CHECK (expression): runs expression before insertion to check if valid or not 
+  - FOREIGN KEY: each value in this column corresponds to another value in a column in another table
 
-## Lesson 18: 
+## Lesson 17: Altering tables
+- ALTER TABLE statement to add/remove/modify columns and table constraints
+- ALTER TABLE mytable
+- Add columns
+  - ADD column Datatype OptionalTableConstraint
+    - DEFAULT default_value;
+- Remove columns
+  - ALTER TABLE mytable
+  - DROP columnname;
+- Rename table
+  - ALTER TABLE mytable
+  - RENAME TO newtablename;
+
+## Lesson 18: Dropping tables
+- DROP TABLE IF EXISTS nameoftable;
+  - Deletes whole table including all data and metadata
+  - If another table dependent on current table being removed (FOREIGN KEY dependency), then will have to update all dependent tables first to remove dependent rows or remove those tables entirely
