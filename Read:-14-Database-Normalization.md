@@ -1,0 +1,25 @@
+https://www.essentialsql.com/get-ready-to-learn-sql-database-normalization-explained-in-simple-english/
+
+- Organize database into tables and columns
+- Limiting a table to 1 purpose = reducing duplicate data contained within database = removing database modification issues downstream
+- 3 normal forms most databases adhere to using
+- As tables follow more of these forms, they will avoid anomalies and will become more focused toward a topic/sole purpose
+- Reasons for normalization
+  - Minimize duplicate data
+    - Duplicate data:
+      - Increases storage, decreases performance
+      - Becomes difficult to maintain changes
+  - Minimize/avoid data mod issues
+    - Insert anomaly
+    - Update anomaly
+    - Deletion anomaly
+  - Simplify queries
+    - Search and sort issues
+- Definition of normalization
+  - NF = normal form
+  - 1NF: info stored in relational table with each column containing atomic values
+    - https://www.essentialsql.com/get-ready-to-learn-sql-8-database-first-normal-form-explained-in-simple-english/
+  - 2NF: table in 1NF and all columns depend on table's primary key
+    - https://www.essentialsql.com/get-ready-to-learn-sql-10-database-second-normal-form-explained-in-simple-english/
+  - 3NF: table in 2NF and all columns not transitively dependent on primary key
+    - https://www.essentialsql.com/get-ready-to-learn-sql-11-database-third-normal-form-explained-in-simple-english/
